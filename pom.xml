@@ -44,6 +44,16 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
         <maven.compiler.release>21</maven.compiler.release>
+
+        <!-- Plugin Versions -->
+        <maven.plugin.version.compiler>3.16.0</maven.plugin.version.compiler>
+        <maven.plugin.version.surefire>3.6.1</maven.plugin.version.surefire>
+        <maven.plugin.version.failsafe>3.6.1</maven.plugin.version.failsafe>
+        <maven.plugin.version.resources>3.5.0</maven.plugin.version.resources>
+        <maven.plugin.version.jar>3.5.1</maven.plugin.version.jar>
+        <maven.plugin.version.clean>3.5.0</maven.plugin.version.clean>
+        <maven.plugin.version.install>3.2.0</maven.plugin.version.install>
+        <maven.plugin.version.deploy>3.2.0</maven.plugin.version.deploy>
     </properties>
 
     <build>
@@ -52,42 +62,42 @@
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-compiler-plugin</artifactId>
-                    <version>3.16.0</version>
+                    <version>${maven.plugin.version.compiler}</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-surefire-plugin</artifactId>
-                    <version>3.6.1</version>
+                    <version>${maven.plugin.version.surefire}</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-failsafe-plugin</artifactId>
-                    <version>3.6.1</version>
+                    <version>${maven.plugin.version.failsafe}</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-resources-plugin</artifactId>
-                    <version>3.5.0</version>
+                    <version>${maven.plugin.version.resources}</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-jar-plugin</artifactId>
-                    <version>3.5.1</version>
+                    <version>${maven.plugin.version.jar}</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-clean-plugin</artifactId>
-                    <version>3.5.0</version>
+                    <version>${maven.plugin.version.clean}</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-install-plugin</artifactId>
-                    <version>3.2.0</version>
+                    <version>${maven.plugin.version.install}</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-deploy-plugin</artifactId>
-                    <version>3.2.0</version>
+                    <version>${maven.plugin.version.deploy}</version>
                 </plugin>
             </plugins>
         </pluginManagement>
